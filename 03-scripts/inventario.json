@@ -1,0 +1,7 @@
+[
+  {"nombre": "R1-DOLORES", "ip": "127.0.0.1", "tipo": "cisco_ios", "sucursal": "Dolores Hidalgo", "credenciales": "LAB", "puerto_ssh": 2201, "esquema": "http", "puerto_api": 8081, "verificar_tls": true},
+  {"nombre": "R2-SANMIGUEL", "ip": "127.0.0.1", "tipo": "cisco_ios", "sucursal": "San Miguel de Allende", "credenciales": "LAB", "puerto_ssh": 2202, "esquema": "http", "puerto_api": 8082, "verificar_tls": true},
+  {"nombre": "R3-CELAYA", "ip": "127.0.0.1", "tipo": "cisco_ios", "sucursal": "Celaya", "credenciales": "LAB", "puerto_ssh": 2203, "esquema": "http", "puerto_api": 8083, "verificar_tls": true},
+  {"nombre": "R4-LEON", "ip": "10.0.12.260", "tipo": "cisco_ios", "sucursal": "Leon", "credenciales": "LAB", "puerto_ssh": 22, "esquema": "https", "puerto_api": 443, "verificar_tls": true},
+  {"nombre": "R5-CAT8000V", "ip": "10.10.20.48", "tipo": "cisco_ios", "sucursal": "Cisco DevNet Sandbox", "credenciales": "DEVNET", "puerto_ssh": 22, "esquema": "https", "puerto_api": 443, "verificar_tls": false}
+]

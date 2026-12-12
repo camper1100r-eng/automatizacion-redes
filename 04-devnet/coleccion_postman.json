@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "RESTCONF U4 R1 - Miguel Angel",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "username",
+        "value": "{{usuario}}"
+      },
+      {
+        "key": "password",
+        "value": "{{clave}}"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:8081"
+    },
+    {
+      "key": "usuario",
+      "value": ""
+    },
+    {
+      "key": "clave",
+      "value": ""
+    },
+    {
+      "key": "sandbox",
+      "value": "https://devnetsandboxiosxe.cisco.com"
+    }
+  ],
+  "item": [
+    {
+      "name": "Miguel Angel - 200 GigabitEthernet1 (simulador)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/yang-data+json"
+          }
+        ],
+        "url": "{{base}}/restconf/data/ietf-interfaces:interfaces/interface=GigabitEthernet1"
+      }
+    },
+    {
+      "name": "Miguel Angel - 401 sin credenciales (Cisco DevNet)",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/yang-data+json"
+          }
+        ],
+        "url": "{{sandbox}}/restconf/data/ietf-interfaces:interfaces/interface=GigabitEthernet1"
+      }
+    },
+    {
+      "name": "Miguel Angel - 404 interfaz inexistente (simulador)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/yang-data+json"
+          }
+        ],
+        "url": "{{base}}/restconf/data/ietf-interfaces:interfaces/interface=GigabitEthernet99"
+      }
+    },
+    {
+      "name": "Miguel Angel - 406 Accept incorrecto (simulador)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "text/html"
+          }
+        ],
+        "url": "{{base}}/restconf/data/ietf-interfaces:interfaces/interface=GigabitEthernet1"
+      }
+    }
+  ]
+}

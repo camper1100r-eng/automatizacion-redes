@@ -1,0 +1,4 @@
+# Archivo con error de indentacion a proposito (pregunta 4)
+vlans:
+  - id: 10
+     nombre: datos

@@ -1,0 +1,51 @@
+# Pipeline de CI/CD para los scripts de red - Miguel Angel
+name: pipeline-redes
+
+# Disparador: cada push a main y cada pull request
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # Etapa 1 (build): si flake8 encuentra un error, todo se detiene
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install flake8
+      - run: flake8 --max-line-length 100 03-scripts 04-devnet 05-iac 06-cicd laboratorio
+
+  # Etapa 2 (test): solo corre si lint paso
+  test:
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install pytest
+      - run: pytest -v
+
+  # Etapa 3 (release): solo si lint y test pasaron, y solo en main
+  release:
+    needs: [lint, test]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          gh release create "v1.0.${{ github.run_number }}"
+          --target "${{ github.sha }}" --generate-notes

@@ -1,0 +1,210 @@
+[
+  {
+    "fecha_hora": "2026-12-11T18:34:47",
+    "host": "R1-DOLORES",
+    "ip": "127.0.0.1",
+    "sucursal": "Dolores Hidalgo",
+    "estado_ssh": "ok",
+    "estado_restconf": "ok (200)",
+    "interfaces": [
+      {
+        "nombre": "GigabitEthernet1",
+        "ip": "192.168.10.1",
+        "estado": "up",
+        "protocolo": "up"
+      },
+      {
+        "nombre": "GigabitEthernet2",
+        "ip": "10.10.10.1",
+        "estado": "up",
+        "protocolo": "up"
+      },
+      {
+        "nombre": "GigabitEthernet3",
+        "ip": "unassigned",
+        "estado": "administratively down",
+        "protocolo": "down"
+      }
+    ],
+    "interfaces_restconf": [
+      {
+        "nombre": "GigabitEthernet1",
+        "activa": true
+      },
+      {
+        "nombre": "GigabitEthernet2",
+        "activa": true
+      },
+      {
+        "nombre": "GigabitEthernet3",
+        "activa": false
+      }
+    ],
+    "errores": []
+  },
+  {
+    "fecha_hora": "2026-12-11T18:34:47",
+    "host": "R2-SANMIGUEL",
+    "ip": "127.0.0.1",
+    "sucursal": "San Miguel de Allende",
+    "estado_ssh": "ok",
+    "estado_restconf": "ok (200)",
+    "interfaces": [
+      {
+        "nombre": "GigabitEthernet1",
+        "ip": "192.168.20.1",
+        "estado": "up",
+        "protocolo": "up"
+      },
+      {
+        "nombre": "GigabitEthernet2",
+        "ip": "10.10.20.1",
+        "estado": "up",
+        "protocolo": "up"
+      },
+      {
+        "nombre": "GigabitEthernet3",
+        "ip": "unassigned",
+        "estado": "administratively down",
+        "protocolo": "down"
+      }
+    ],
+    "interfaces_restconf": [
+      {
+        "nombre": "GigabitEthernet1",
+        "activa": true
+      },
+      {
+        "nombre": "GigabitEthernet2",
+        "activa": true
+      },
+      {
+        "nombre": "GigabitEthernet3",
+        "activa": false
+      }
+    ],
+    "errores": []
+  },
+  {
+    "fecha_hora": "2026-12-11T18:34:48",
+    "host": "R3-CELAYA",
+    "ip": "127.0.0.1",
+    "sucursal": "Celaya",
+    "estado_ssh": "fallo",
+    "estado_restconf": "ok (200)",
+    "interfaces": [],
+    "interfaces_restconf": [
+      {
+        "nombre": "GigabitEthernet1",
+        "activa": true
+      },
+      {
+        "nombre": "GigabitEthernet2",
+        "activa": true
+      },
+      {
+        "nombre": "GigabitEthernet3",
+        "activa": false
+      }
+    ],
+    "errores": [
+      "SSH: NetmikoTimeoutException: TCP connection to device failed."
+    ]
+  },
+  {
+    "fecha_hora": "2026-12-11T18:34:50",
+    "host": "R4-LEON",
+    "ip": "10.0.12.260",
+    "sucursal": "Leon",
+    "estado_ssh": "omitido",
+    "estado_restconf": "omitido",
+    "interfaces": [],
+    "interfaces_restconf": [],
+    "errores": [
+      "IP invalida en el inventario: 10.0.12.260"
+    ]
+  },
+  {
+    "fecha_hora": "2026-12-11T18:34:50",
+    "host": "R5-CAT8000V",
+    "ip": "10.10.20.48",
+    "sucursal": "Cisco DevNet Sandbox",
+    "estado_ssh": "ok",
+    "estado_restconf": "ok (200)",
+    "interfaces": [
+      {
+        "nombre": "GigabitEthernet1",
+        "ip": "10.10.20.48",
+        "estado": "up",
+        "protocolo": "up"
+      },
+      {
+        "nombre": "GigabitEthernet2",
+        "ip": "unassigned",
+        "estado": "administratively down",
+        "protocolo": "down"
+      },
+      {
+        "nombre": "GigabitEthernet3",
+        "ip": "unassigned",
+        "estado": "administratively down",
+        "protocolo": "down"
+      },
+      {
+        "nombre": "Loopback0",
+        "ip": "10.0.0.1",
+        "estado": "up",
+        "protocolo": "up"
+      },
+      {
+        "nombre": "Loopback10",
+        "ip": "unassigned",
+        "estado": "up",
+        "protocolo": "up"
+      },
+      {
+        "nombre": "Loopback109",
+        "ip": "10.255.255.9",
+        "estado": "up",
+        "protocolo": "up"
+      },
+      {
+        "nombre": "VirtualPortGroup0",
+        "ip": "192.168.1.1",
+        "estado": "up",
+        "protocolo": "up"
+      }
+    ],
+    "interfaces_restconf": [
+      {
+        "nombre": "GigabitEthernet1",
+        "activa": true
+      },
+      {
+        "nombre": "GigabitEthernet2",
+        "activa": false
+      },
+      {
+        "nombre": "GigabitEthernet3",
+        "activa": false
+      },
+      {
+        "nombre": "Loopback0",
+        "activa": true
+      },
+      {
+        "nombre": "Loopback10",
+        "activa": true
+      },
+      {
+        "nombre": "Loopback109",
+        "activa": true
+      },
+      {
+        "nombre": "VirtualPortGroup0",
+        "activa": true
+      }
+    ],
+    "errores": []
+  }
+]

@@ -1,0 +1,8 @@
+netmiko
+requests
+python-dotenv
+PyYAML
+paramiko
+Flask
+flake8
+pytest
