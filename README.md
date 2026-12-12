@@ -2,6 +2,8 @@
 
 Autor: Miguel Angel
 
+**Documento de entrega con las respuestas y capturas:** [Unidad_IV_R1_Miguel_Angel.pdf](Unidad_IV_R1_Miguel_Angel.pdf)
+
 | Carpeta | Contenido |
 |---|---|
 | `03-scripts` | Validación del inventario por SSH y RESTCONF, con reporte JSON |
