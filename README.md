@@ -25,3 +25,8 @@ En otra ventana de CMD:
 
 Para usar el Cisco DevNet Sandbox hay que reservar el Catalyst 8000v, conectar la VPN, escribir `DEVNET_USUARIO` y `DEVNET_CLAVE` en `.env`
 y ejecutar `python 04-devnet/restconf_interfaz.py`.
+
+## Pipeline
+
+Cada push a `main` ejecuta lint, test y release. Los resultados están en
+https://github.com/camper1100r-eng/automatizacion-redes/actions
